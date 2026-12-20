@@ -18,12 +18,6 @@ window.NAV_CONFIG = {
             items: [
                 { label: '垃圾分类小游戏', url: 'assets/sorting_game', icon: '🗑️' },
             ],
-        },
-        {
-            name: '待开发',
-            items: [
-                { label: '图表测试', url: 'pages/chart.html', desc: '尚未完成', icon: '📊', disabled: true, tag: 'TODO' },
-            ],
-        },
+        }
     ],
 };
